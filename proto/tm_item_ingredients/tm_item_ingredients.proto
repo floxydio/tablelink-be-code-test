@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option go_package = "table_link_be/api/gen/go/tmitemingredientspb";
+
+message TMItemingredientResponse {
+  int32 status = 1;
+  bool error = 2;
+  repeated TmItemIngredientsData data = 3;
+  string message = 4;
+}
+
+message TmItemIngredientsData {
+  string uuid_item = 1;
+  string uuid_ingredient = 2;
+}
+
+message TmItemIngredientDeleteRequest {
+  string uuid_item = 1;
+  string uuid_ingredient = 2;
+}
+
+service TMItemIngredients {
+  rpc DeleteTmItemIngredient (TmItemIngredientDeleteRequest)
+      returns (TMItemingredientResponse);
+}

@@ -1,0 +1,8 @@
+version: v2
+
+lint:
+  ignore_only:
+    FILE_LOWER_SNAKE_CASE:
+      - buf.yaml
+  except:
+    - MAX_LINE_LENGTH
