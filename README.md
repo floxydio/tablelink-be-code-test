@@ -12,11 +12,20 @@ Database : PostgreSQL (Running from Docker)
 #How To Run
 
 1. Generate Proto first "buf generate" 
-2. Dont Forget to set .env
+2. Dont Forget to create .env 
 3. And run " go run app/main.go " or "./run.sh"
 
 
-Note
+Here env: 
 
 
-I will not add the .env file to .gitignore as the TableLink code test requires it to be part of the submission.
+```env
+DB_HOST=127.0.0.1
+DB_USER=dev
+DB_PASSWORD=dev
+DB_NAME=table_link
+DB_PORT=54320
+DB_TIMEZONE=Asia/Jakarta
+PORT=3500
+
+```
